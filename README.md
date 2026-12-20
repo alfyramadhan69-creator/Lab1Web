@@ -1,7 +1,7 @@
 # Praktikum 1: HTML Dasar
 
 **Nama:** Alfy Ramadhan
-**Program Studi:** Teknik Informatika — Universitas Pelita Bangsa
+**Program Studi:** Teknik Informatika - Universitas Pelita Bangsa
 **Mata Kuliah:** Pemrograman Web
 
 ## Tujuan
