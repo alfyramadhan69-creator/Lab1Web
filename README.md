@@ -16,7 +16,7 @@ Membuat file `index.html` dengan struktur dasar HTML5: deklarasi `<!DOCTYPE html
 
 
 
-![Langkah 1](screenshots/1.png)
+![Langkah 1](screenshots/1.PNG)
 
 
 
@@ -25,7 +25,7 @@ Menambahkan dua paragraf menggunakan tag `<p>`, masing-masing diberi komentar HT
 
 
 
-![Langkah 2](screenshots/1.png)
+![Langkah 2](screenshots/1.PNG)
 
 
 
@@ -34,7 +34,7 @@ Menambahkan heading `<h1>` sebelum paragraf pertama dan `<h2>` sebelum paragraf 
 
 
 
-![Langkah 3](screenshots/2.png)
+![Langkah 3](screenshots/2.PNG)
 
 
 
@@ -43,7 +43,7 @@ Menyisipkan gambar profil menggunakan tag `<img>` dengan atribut `src`, `width`,
 
 
 
-![Langkah 4](screenshots/3.png)
+![Langkah 4](screenshots/3.PNG)
 
 
 
@@ -52,7 +52,7 @@ Mengatur ukuran tampilan gambar dengan mengubah nilai atribut `width` pada tag `
 
 
 
-![Langkah 5](screenshots/3.1.png)
+![Langkah 5](screenshots/3.1.PNG)
 
 
 
@@ -61,7 +61,7 @@ Membuat file `halaman2.html` dan menghubungkannya dengan `index.html` menggunaka
 
 
 
-![Langkah 6](screenshots/4.png)
+![Langkah 6](screenshots/4.PNG)
 
 
 
@@ -70,7 +70,7 @@ Menambahkan `<ul>` untuk daftar keahlian (tanpa urutan) dan `<ol>` untuk daftar 
 
 
 
-![Langkah 7](screenshots/5.png)
+![Langkah 7](screenshots/5.PNG)
 
 
 
@@ -79,7 +79,7 @@ Menambahkan komentar HTML sebagai penanda tiap bagian kode, lalu menggabungkan s
 
 
 
-![Langkah 8](screenshots/6.png)
+![Langkah 8](screenshots/6.PNG)
 
 
 
